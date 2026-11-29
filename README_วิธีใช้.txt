@@ -1,11 +1,13 @@
-วิธีนำขึ้น GitHub Pages (ทำครั้งเดียว)
-1. สมัคร/เข้าสู่ระบบ github.com แล้วกด New repository ตั้งชื่อเช่น ems-pk6 (ถ้าไม่ต้องการให้ค้นหาเจอ ตั้งชื่อยาก ๆ) เลือก Public แล้วกด Create
-2. แตกไฟล์ ZIP นี้ แล้วเข้า repo กด Add file > Upload files ลากไฟล์และโฟลเดอร์ทั้งหมด (index.html, manifest.webmanifest, sw.js, .nojekyll, โฟลเดอร์ lib และ icons) ลงไป กด Commit changes
-3. ไปที่ Settings > Pages > Source เลือก Deploy from a branch > Branch: main > โฟลเดอร์ / (root) > Save รอ 1-2 นาที จะได้ลิงก์ https://ชื่อผู้ใช้.github.io/ems-pk6/
+ชุดไฟล์นี้ป้องกันด้วยรหัสผ่าน (ข้อมูลถูกเข้ารหัสใน index.html)
+สำคัญ: ถ้าเคยอัปโหลดเวอร์ชันก่อนหน้า (ไม่มีรหัสผ่าน) ขึ้น repo ไว้แล้ว ประวัติของ GitHub ยังเก็บไฟล์เก่าที่อ่านได้ ให้ลบ repo เดิมทั้งหมด (Settings > Danger Zone > Delete this repository) แล้วสร้าง repo ใหม่ชื่อใหม่ อัปโหลดชุดนี้ลงไปแทน
 
-ติดตั้งเป็นแอป
-- Android: เปิดลิงก์ใน Chrome > เมนูสามจุด > ติดตั้งแอป (หรือ เพิ่มไปยังหน้าจอหลัก)
-- Windows: เปิดลิงก์ใน Edge หรือ Chrome > กดไอคอนติดตั้งที่ขวาของแถบที่อยู่ (หรือเมนู > Apps > Install this site as an app)
+ขั้นตอน (ทำครั้งเดียว)
+1. github.com > New repository ตั้งชื่อใหม่ > Public > Create
+2. แตก ZIP แล้ว Add file > Upload files ลากไฟล์/โฟลเดอร์ทั้งหมด (index.html, manifest.webmanifest, sw.js, .nojekyll, lib, icons) > Commit changes
+3. Settings > Pages > Deploy from a branch > main > / (root) > Save รอ 1-2 นาที ได้ลิงก์ https://ชื่อผู้ใช้.github.io/ชื่อrepo/
+4. ติดตั้งแอป: Android = Chrome > เมนูสามจุด > ติดตั้งแอป | Windows = Edge/Chrome > ไอคอนติดตั้งที่แถบที่อยู่
 
-อัปเดตทุกเช้า: นำไฟล์ index.html ใหม่ที่ได้ไปอัปโหลดทับใน repo (Add file > Upload files > Commit) ไฟล์อื่นไม่ต้องอัปโหลดซ้ำ แอปจะดึงข้อมูลใหม่เองเมื่อเปิดตอนมีอินเทอร์เน็ต
-หมายเหตุ: repo Public = ทุกคนที่มีลิงก์ (และใครเปิด repo ดู) เห็นไฟล์และข้อมูลทั้งหมดรวมเลขพัสดุ
+การใช้งาน: ใส่ชื่อผู้ใช้และรหัสผ่าน (USER = ผู้ใช้, admin = Admin) (ติ๊ก "จำไว้ในเครื่องนี้" ถ้าเป็นเครื่องส่วนตัว จะไม่ต้องใส่ซ้ำ)
+- ผู้ใช้: ดูอย่างเดียว ปุ่ม Capture/Excel ใช้ดาวน์โหลดข้อมูลไปแก้ในไฟล์ของตัวเอง
+- Admin: เหมือนผู้ใช้ + ปุ่ม "🛠️ Admin" มุมขวาล่าง (ดาวน์โหลด Excel ทุกหัวข้อ)
+อัปเดตทุกเช้า: อัปโหลด index.html ใหม่ทับ (ไฟล์อื่นไม่ต้องอัป)
